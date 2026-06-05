@@ -1,0 +1,25 @@
+@model HospitalManagementSystem.Models.Doctor
+
+<h2>Create Doctor</h2>
+
+<form method="post">
+
+    <label>Doctor Name</label>
+    <input asp-for="DoctorName" class="form-control" />
+
+    <label>Specialty</label>
+    <input asp-for="Specialty" class="form-control" />
+
+    <label>Department ID</label>
+    <input asp-for="DepartmentID" class="form-control" />
+
+    <label>Phone</label>
+    <input asp-for="Phone" class="form-control" />
+
+    <br />
+
+    <button type="submit" class="btn btn-success">
+        Save
+    </button>
+
+</form>

@@ -1,0 +1,28 @@
+@model HospitalManagementSystem.Models.Patient
+
+<h2>Create Patient</h2>
+
+<form method="post">
+
+    <label>First Name</label>
+    <input asp-for="FirstName" class="form-control" />
+
+    <label>Last Name</label>
+    <input asp-for="LastName" class="form-control" />
+
+    <label>Gender</label>
+    <input asp-for="Gender" class="form-control" />
+
+    <label>Birth Date</label>
+    <input asp-for="BirthDate" class="form-control" />
+
+    <label>Phone</label>
+    <input asp-for="Phone" class="form-control" />
+
+    <br />
+
+    <button type="submit" class="btn btn-success">
+        Save
+    </button>
+
+</form>

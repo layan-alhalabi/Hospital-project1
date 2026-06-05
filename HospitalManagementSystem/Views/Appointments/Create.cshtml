@@ -1,0 +1,28 @@
+@model HospitalManagementSystem.Models.Appointment
+
+<h2>Create Appointment</h2>
+
+<form method="post">
+
+    <label>Appointment ID</label>
+    <input asp-for="AppointmentID" class="form-control" />
+
+    <label>Patient ID</label>
+    <input asp-for="PatientID" class="form-control" />
+
+    <label>Doctor ID</label>
+    <input asp-for="DoctorID" class="form-control" />
+
+    <label>Appointment Date</label>
+    <input asp-for="AppointmentDate" class="form-control" />
+
+    <label>Status</label>
+    <input asp-for="Status" class="form-control" />
+
+    <br />
+
+    <button type="submit" class="btn btn-success">
+        Save
+    </button>
+
+</form>

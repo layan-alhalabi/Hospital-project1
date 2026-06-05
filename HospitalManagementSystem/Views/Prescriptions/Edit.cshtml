@@ -1,0 +1,19 @@
+@model HospitalManagementSystem.Models.Prescription
+
+<h2>Edit Prescription</h2>
+
+<form method="post">
+
+    <input asp-for="PrescriptionID" type="hidden" />
+    <input asp-for="RecordID" class="hidden" />
+
+    <input asp-for="MedicineName" class="form-control" />
+    <input asp-for="Dosage" class="form-control" />
+
+    <br />
+
+    <button type="submit" class="btn btn-warning">
+        Update
+    </button>
+
+</form>

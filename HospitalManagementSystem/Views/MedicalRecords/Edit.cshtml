@@ -1,0 +1,20 @@
+@model HospitalManagementSystem.Models.MedicalRecord
+
+<h2>Edit Medical Record</h2>
+
+<form method="post">
+
+    <input asp-for="RecordID" type="hidden" />
+    <input asp-for="PatientID" type="hidden" />
+    <input asp-for="DoctorID" type="hidden" />
+
+    <input asp-for="Diagnosis" class="form-control" />
+    <input asp-for="Treatment" class="form-control" />
+
+    <br />
+
+    <button type="submit" class="btn btn-warning">
+        Update
+    </button>
+
+</form>

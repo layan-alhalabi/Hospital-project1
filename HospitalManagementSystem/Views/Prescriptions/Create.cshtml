@@ -1,0 +1,25 @@
+@model HospitalManagementSystem.Models.Prescription
+
+<h2>Create Prescription</h2>
+
+<form method="post">
+
+    <label>Prescription ID</label>
+    <input asp-for="PrescriptionID" class="form-control" />
+
+    <label>Record ID</label>
+    <input asp-for="RecordID" class="form-control" />
+
+    <label>Medicine Name</label>
+    <input asp-for="MedicineName" class="form-control" />
+
+    <label>Dosage</label>
+    <input asp-for="Dosage" class="form-control" />
+
+    <br />
+
+    <button type="submit" class="btn btn-success">
+        Save
+    </button>
+
+</form>

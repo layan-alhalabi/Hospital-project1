@@ -1,0 +1,20 @@
+@model HospitalManagementSystem.Models.Appointment
+
+<h2>Edit Appointment</h2>
+
+<form method="post">
+
+    <input asp-for="AppointmentID" type="hidden" />
+    <input asp-for="PatientID" class="hidden" />
+    <input asp-for="DoctorID" class="hidden" />
+
+    <input asp-for="AppointmentDate" class="form-control" />
+    <input asp-for="Status" class="form-control" />
+
+    <br />
+
+    <button type="submit" class="btn btn-warning">
+        Update
+    </button>
+
+</form>

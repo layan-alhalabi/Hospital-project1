@@ -1,0 +1,17 @@
+@model HospitalManagementSystem.Models.Department
+
+<h2>Edit Department</h2>
+
+<form method="post">
+
+    <input asp-for="DepartmentID" type="hidden" />
+
+    <input asp-for="DepartmentName" class="form-control" />
+
+    <br />
+
+    <button type="submit" class="btn btn-warning">
+        Update
+    </button>
+
+</form>

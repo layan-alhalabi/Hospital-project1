@@ -1,0 +1,21 @@
+@model HospitalManagementSystem.Models.Patient
+
+<h2>Edit Patient</h2>
+
+<form method="post">
+
+    <input asp-for="PatientID" type="hidden" />
+
+    <input asp-for="FirstName" class="form-control" />
+    <input asp-for="LastName" class="form-control" />
+    <input asp-for="Gender" class="form-control" />
+    <input asp-for="BirthDate" class="form-control" />
+    <input asp-for="Phone" class="form-control" />
+
+    <br />
+
+    <button type="submit" class="btn btn-warning">
+        Update
+    </button>
+
+</form>

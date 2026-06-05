@@ -1,0 +1,28 @@
+@model HospitalManagementSystem.Models.MedicalRecord
+
+<h2>Create Medical Record</h2>
+
+<form method="post">
+
+    <label>Record ID</label>
+    <input asp-for="RecordID" class="form-control" />
+
+    <label>Patient ID</label>
+    <input asp-for="PatientID" class="form-control" />
+
+    <label>Doctor ID</label>
+    <input asp-for="DoctorID" class="form-control" />
+
+    <label>Diagnosis</label>
+    <input asp-for="Diagnosis" class="form-control" />
+
+    <label>Treatment</label>
+    <input asp-for="Treatment" class="form-control" />
+
+    <br />
+
+    <button type="submit" class="btn btn-success">
+        Save
+    </button>
+
+</form>
